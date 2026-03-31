@@ -35,6 +35,9 @@ import org.freeplane.core.resources.components.PreferencesDialogLauncher;
 import org.freeplane.core.resources.components.ShowPreferencesAction;
 import org.freeplane.core.ui.IndexedTree;
 import org.freeplane.core.ui.flatlaf.FlatAtomOneDarkContrastIJTheme;
+import org.freeplane.core.ui.flatlaf.FlatDraculaIJTheme;
+import org.freeplane.core.ui.flatlaf.FlatMaterialOceanicIJTheme;
+import org.freeplane.core.ui.flatlaf.FlatNordIJTheme;
 import org.freeplane.core.ui.flatlaf.FlatSolarizedLightIJTheme;
 import org.freeplane.core.ui.menubuilders.generic.UserRole;
 import org.freeplane.core.undo.IActor;
@@ -153,6 +156,12 @@ public class MModeController extends ModeController {
 		translatedLafNames.add("Flat Darcula");
 		lafNames.add(FlatAtomOneDarkContrastIJTheme.class.getName());
 		translatedLafNames.add("Atom One Dark Contrast (Material)");
+		lafNames.add(FlatNordIJTheme.class.getName());
+		translatedLafNames.add("Flat Nord");
+		lafNames.add(FlatDraculaIJTheme.class.getName());
+		translatedLafNames.add("Flat Dracula");
+		lafNames.add(FlatMaterialOceanicIJTheme.class.getName());
+		translatedLafNames.add("Flat Material Oceanic");
 		addCurrentLookAndFeelIfNecessary(lafNames, translatedLafNames);
 		optionPanelBuilder.addEditableComboProperty("Appearance/look_and_feel/lookandfeel", LOOKANDFEEL_PROPERTY, lafNames,
 		    translatedLafNames, IndexedTree.AS_CHILD);

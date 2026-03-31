@@ -51,12 +51,12 @@ public class NodeGeometryModel {
 
 
 
-	final static public Quantity<LengthUnit> DEFAULT_MARGIN = new Quantity<LengthUnit>(2, LengthUnit.pt);
+	final static public Quantity<LengthUnit> DEFAULT_MARGIN = new Quantity<LengthUnit>(4, LengthUnit.pt);
 	public static NodeGeometryModel NULL_SHAPE = new NodeGeometryModel(null, DEFAULT_MARGIN, DEFAULT_MARGIN, false);
 	public static final NodeGeometryModel AS_PARENT = NULL_SHAPE.withShape(NodeStyleShape.as_parent);
 	public static final NodeGeometryModel FORK = NULL_SHAPE.withShape(NodeStyleShape.fork);
-	private static final Quantity<LengthUnit> DEFAULT_HORIZONTAL_OVAL_MARGIN = new Quantity<LengthUnit>(6, LengthUnit.pt);
-	private static final Quantity<LengthUnit> DEFAULT_VERTICAL_OVAL_MARGIN = new Quantity<LengthUnit>(12, LengthUnit.pt);
+	private static final Quantity<LengthUnit> DEFAULT_HORIZONTAL_OVAL_MARGIN = new Quantity<LengthUnit>(8, LengthUnit.pt);
+	private static final Quantity<LengthUnit> DEFAULT_VERTICAL_OVAL_MARGIN = new Quantity<LengthUnit>(14, LengthUnit.pt);
 	public static final NodeGeometryModel DEFAULT_ROOT_OVAL = NULL_SHAPE.withShape(NodeStyleShape.oval)
 			.withHorizontalMargin(DEFAULT_HORIZONTAL_OVAL_MARGIN).withVerticalMargin(DEFAULT_VERTICAL_OVAL_MARGIN);
 	public NodeStyleShape getShape() {

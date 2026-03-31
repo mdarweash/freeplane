@@ -40,7 +40,7 @@ class BubblePainter extends RectanglePainter {
 	}
 
     private int getArcWidth() {
-        int minimumArcWidth = mainView.getNodeView().getMap().getZoomed(10);
+        int minimumArcWidth = mainView.getNodeView().getMap().getZoomed(20);
         return minimumArcWidth;
     }
 
